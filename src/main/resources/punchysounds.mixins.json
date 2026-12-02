@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.punchy.sounds.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["SoundManagerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

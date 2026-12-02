@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "punchysounds",
+  "version": "${version}",
+  "name": "Punchy Sounds",
+  "description": "Âm thanh PVP đầm chắc theo từng vũ khí, tiếng đặt block thích tai, và âm thanh thay đổi theo môi trường (hang, dưới nước, Nether, End). Chỉ cần cài ở client.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.punchy.sounds.PunchySoundsClient"]
+  },
+  "mixins": ["punchysounds.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

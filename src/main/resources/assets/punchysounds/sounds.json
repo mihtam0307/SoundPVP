@@ -1,0 +1,602 @@
+{
+ "fist_hit_default": {
+  "sounds": [
+   "punchysounds:fist_hit_default"
+  ]
+ },
+ "fist_crit_default": {
+  "sounds": [
+   "punchysounds:fist_crit_default"
+  ]
+ },
+ "fist_hit_cave": {
+  "sounds": [
+   "punchysounds:fist_hit_cave"
+  ]
+ },
+ "fist_crit_cave": {
+  "sounds": [
+   "punchysounds:fist_crit_cave"
+  ]
+ },
+ "fist_hit_underwater": {
+  "sounds": [
+   "punchysounds:fist_hit_underwater"
+  ]
+ },
+ "fist_crit_underwater": {
+  "sounds": [
+   "punchysounds:fist_crit_underwater"
+  ]
+ },
+ "fist_hit_nether": {
+  "sounds": [
+   "punchysounds:fist_hit_nether"
+  ]
+ },
+ "fist_crit_nether": {
+  "sounds": [
+   "punchysounds:fist_crit_nether"
+  ]
+ },
+ "fist_hit_end": {
+  "sounds": [
+   "punchysounds:fist_hit_end"
+  ]
+ },
+ "fist_crit_end": {
+  "sounds": [
+   "punchysounds:fist_crit_end"
+  ]
+ },
+ "sword_hit_default": {
+  "sounds": [
+   "punchysounds:sword_hit_default"
+  ]
+ },
+ "sword_crit_default": {
+  "sounds": [
+   "punchysounds:sword_crit_default"
+  ]
+ },
+ "sword_hit_cave": {
+  "sounds": [
+   "punchysounds:sword_hit_cave"
+  ]
+ },
+ "sword_crit_cave": {
+  "sounds": [
+   "punchysounds:sword_crit_cave"
+  ]
+ },
+ "sword_hit_underwater": {
+  "sounds": [
+   "punchysounds:sword_hit_underwater"
+  ]
+ },
+ "sword_crit_underwater": {
+  "sounds": [
+   "punchysounds:sword_crit_underwater"
+  ]
+ },
+ "sword_hit_nether": {
+  "sounds": [
+   "punchysounds:sword_hit_nether"
+  ]
+ },
+ "sword_crit_nether": {
+  "sounds": [
+   "punchysounds:sword_crit_nether"
+  ]
+ },
+ "sword_hit_end": {
+  "sounds": [
+   "punchysounds:sword_hit_end"
+  ]
+ },
+ "sword_crit_end": {
+  "sounds": [
+   "punchysounds:sword_crit_end"
+  ]
+ },
+ "axe_hit_default": {
+  "sounds": [
+   "punchysounds:axe_hit_default"
+  ]
+ },
+ "axe_crit_default": {
+  "sounds": [
+   "punchysounds:axe_crit_default"
+  ]
+ },
+ "axe_hit_cave": {
+  "sounds": [
+   "punchysounds:axe_hit_cave"
+  ]
+ },
+ "axe_crit_cave": {
+  "sounds": [
+   "punchysounds:axe_crit_cave"
+  ]
+ },
+ "axe_hit_underwater": {
+  "sounds": [
+   "punchysounds:axe_hit_underwater"
+  ]
+ },
+ "axe_crit_underwater": {
+  "sounds": [
+   "punchysounds:axe_crit_underwater"
+  ]
+ },
+ "axe_hit_nether": {
+  "sounds": [
+   "punchysounds:axe_hit_nether"
+  ]
+ },
+ "axe_crit_nether": {
+  "sounds": [
+   "punchysounds:axe_crit_nether"
+  ]
+ },
+ "axe_hit_end": {
+  "sounds": [
+   "punchysounds:axe_hit_end"
+  ]
+ },
+ "axe_crit_end": {
+  "sounds": [
+   "punchysounds:axe_crit_end"
+  ]
+ },
+ "mace_hit_default": {
+  "sounds": [
+   "punchysounds:mace_hit_default"
+  ]
+ },
+ "mace_crit_default": {
+  "sounds": [
+   "punchysounds:mace_crit_default"
+  ]
+ },
+ "mace_hit_cave": {
+  "sounds": [
+   "punchysounds:mace_hit_cave"
+  ]
+ },
+ "mace_crit_cave": {
+  "sounds": [
+   "punchysounds:mace_crit_cave"
+  ]
+ },
+ "mace_hit_underwater": {
+  "sounds": [
+   "punchysounds:mace_hit_underwater"
+  ]
+ },
+ "mace_crit_underwater": {
+  "sounds": [
+   "punchysounds:mace_crit_underwater"
+  ]
+ },
+ "mace_hit_nether": {
+  "sounds": [
+   "punchysounds:mace_hit_nether"
+  ]
+ },
+ "mace_crit_nether": {
+  "sounds": [
+   "punchysounds:mace_crit_nether"
+  ]
+ },
+ "mace_hit_end": {
+  "sounds": [
+   "punchysounds:mace_hit_end"
+  ]
+ },
+ "mace_crit_end": {
+  "sounds": [
+   "punchysounds:mace_crit_end"
+  ]
+ },
+ "trident_hit_default": {
+  "sounds": [
+   "punchysounds:trident_hit_default"
+  ]
+ },
+ "trident_crit_default": {
+  "sounds": [
+   "punchysounds:trident_crit_default"
+  ]
+ },
+ "trident_hit_cave": {
+  "sounds": [
+   "punchysounds:trident_hit_cave"
+  ]
+ },
+ "trident_crit_cave": {
+  "sounds": [
+   "punchysounds:trident_crit_cave"
+  ]
+ },
+ "trident_hit_underwater": {
+  "sounds": [
+   "punchysounds:trident_hit_underwater"
+  ]
+ },
+ "trident_crit_underwater": {
+  "sounds": [
+   "punchysounds:trident_crit_underwater"
+  ]
+ },
+ "trident_hit_nether": {
+  "sounds": [
+   "punchysounds:trident_hit_nether"
+  ]
+ },
+ "trident_crit_nether": {
+  "sounds": [
+   "punchysounds:trident_crit_nether"
+  ]
+ },
+ "trident_hit_end": {
+  "sounds": [
+   "punchysounds:trident_hit_end"
+  ]
+ },
+ "trident_crit_end": {
+  "sounds": [
+   "punchysounds:trident_crit_end"
+  ]
+ },
+ "spear_hit_default": {
+  "sounds": [
+   "punchysounds:spear_hit_default"
+  ]
+ },
+ "spear_crit_default": {
+  "sounds": [
+   "punchysounds:spear_crit_default"
+  ]
+ },
+ "spear_hit_cave": {
+  "sounds": [
+   "punchysounds:spear_hit_cave"
+  ]
+ },
+ "spear_crit_cave": {
+  "sounds": [
+   "punchysounds:spear_crit_cave"
+  ]
+ },
+ "spear_hit_underwater": {
+  "sounds": [
+   "punchysounds:spear_hit_underwater"
+  ]
+ },
+ "spear_crit_underwater": {
+  "sounds": [
+   "punchysounds:spear_crit_underwater"
+  ]
+ },
+ "spear_hit_nether": {
+  "sounds": [
+   "punchysounds:spear_hit_nether"
+  ]
+ },
+ "spear_crit_nether": {
+  "sounds": [
+   "punchysounds:spear_crit_nether"
+  ]
+ },
+ "spear_hit_end": {
+  "sounds": [
+   "punchysounds:spear_hit_end"
+  ]
+ },
+ "spear_crit_end": {
+  "sounds": [
+   "punchysounds:spear_crit_end"
+  ]
+ },
+ "tool_hit_default": {
+  "sounds": [
+   "punchysounds:tool_hit_default"
+  ]
+ },
+ "tool_crit_default": {
+  "sounds": [
+   "punchysounds:tool_crit_default"
+  ]
+ },
+ "tool_hit_cave": {
+  "sounds": [
+   "punchysounds:tool_hit_cave"
+  ]
+ },
+ "tool_crit_cave": {
+  "sounds": [
+   "punchysounds:tool_crit_cave"
+  ]
+ },
+ "tool_hit_underwater": {
+  "sounds": [
+   "punchysounds:tool_hit_underwater"
+  ]
+ },
+ "tool_crit_underwater": {
+  "sounds": [
+   "punchysounds:tool_crit_underwater"
+  ]
+ },
+ "tool_hit_nether": {
+  "sounds": [
+   "punchysounds:tool_hit_nether"
+  ]
+ },
+ "tool_crit_nether": {
+  "sounds": [
+   "punchysounds:tool_crit_nether"
+  ]
+ },
+ "tool_hit_end": {
+  "sounds": [
+   "punchysounds:tool_hit_end"
+  ]
+ },
+ "tool_crit_end": {
+  "sounds": [
+   "punchysounds:tool_crit_end"
+  ]
+ },
+ "sweep_default": {
+  "sounds": [
+   "punchysounds:sweep_default"
+  ]
+ },
+ "sweep_cave": {
+  "sounds": [
+   "punchysounds:sweep_cave"
+  ]
+ },
+ "sweep_underwater": {
+  "sounds": [
+   "punchysounds:sweep_underwater"
+  ]
+ },
+ "sweep_nether": {
+  "sounds": [
+   "punchysounds:sweep_nether"
+  ]
+ },
+ "sweep_end": {
+  "sounds": [
+   "punchysounds:sweep_end"
+  ]
+ },
+ "knock_default": {
+  "sounds": [
+   "punchysounds:knock_default"
+  ]
+ },
+ "knock_cave": {
+  "sounds": [
+   "punchysounds:knock_cave"
+  ]
+ },
+ "knock_underwater": {
+  "sounds": [
+   "punchysounds:knock_underwater"
+  ]
+ },
+ "knock_nether": {
+  "sounds": [
+   "punchysounds:knock_nether"
+  ]
+ },
+ "knock_end": {
+  "sounds": [
+   "punchysounds:knock_end"
+  ]
+ },
+ "mace_smash_default": {
+  "sounds": [
+   "punchysounds:mace_smash_default"
+  ]
+ },
+ "mace_smash_cave": {
+  "sounds": [
+   "punchysounds:mace_smash_cave"
+  ]
+ },
+ "mace_smash_underwater": {
+  "sounds": [
+   "punchysounds:mace_smash_underwater"
+  ]
+ },
+ "mace_smash_nether": {
+  "sounds": [
+   "punchysounds:mace_smash_nether"
+  ]
+ },
+ "mace_smash_end": {
+  "sounds": [
+   "punchysounds:mace_smash_end"
+  ]
+ },
+ "place_stone_default": {
+  "sounds": [
+   "punchysounds:place_stone_1_default",
+   "punchysounds:place_stone_2_default",
+   "punchysounds:place_stone_3_default"
+  ]
+ },
+ "place_stone_cave": {
+  "sounds": [
+   "punchysounds:place_stone_1_cave",
+   "punchysounds:place_stone_2_cave",
+   "punchysounds:place_stone_3_cave"
+  ]
+ },
+ "place_stone_underwater": {
+  "sounds": [
+   "punchysounds:place_stone_1_underwater",
+   "punchysounds:place_stone_2_underwater",
+   "punchysounds:place_stone_3_underwater"
+  ]
+ },
+ "place_stone_nether": {
+  "sounds": [
+   "punchysounds:place_stone_1_nether",
+   "punchysounds:place_stone_2_nether",
+   "punchysounds:place_stone_3_nether"
+  ]
+ },
+ "place_stone_end": {
+  "sounds": [
+   "punchysounds:place_stone_1_end",
+   "punchysounds:place_stone_2_end",
+   "punchysounds:place_stone_3_end"
+  ]
+ },
+ "place_wood_default": {
+  "sounds": [
+   "punchysounds:place_wood_1_default",
+   "punchysounds:place_wood_2_default",
+   "punchysounds:place_wood_3_default"
+  ]
+ },
+ "place_wood_cave": {
+  "sounds": [
+   "punchysounds:place_wood_1_cave",
+   "punchysounds:place_wood_2_cave",
+   "punchysounds:place_wood_3_cave"
+  ]
+ },
+ "place_wood_underwater": {
+  "sounds": [
+   "punchysounds:place_wood_1_underwater",
+   "punchysounds:place_wood_2_underwater",
+   "punchysounds:place_wood_3_underwater"
+  ]
+ },
+ "place_wood_nether": {
+  "sounds": [
+   "punchysounds:place_wood_1_nether",
+   "punchysounds:place_wood_2_nether",
+   "punchysounds:place_wood_3_nether"
+  ]
+ },
+ "place_wood_end": {
+  "sounds": [
+   "punchysounds:place_wood_1_end",
+   "punchysounds:place_wood_2_end",
+   "punchysounds:place_wood_3_end"
+  ]
+ },
+ "place_soft_default": {
+  "sounds": [
+   "punchysounds:place_soft_1_default",
+   "punchysounds:place_soft_2_default",
+   "punchysounds:place_soft_3_default"
+  ]
+ },
+ "place_soft_cave": {
+  "sounds": [
+   "punchysounds:place_soft_1_cave",
+   "punchysounds:place_soft_2_cave",
+   "punchysounds:place_soft_3_cave"
+  ]
+ },
+ "place_soft_underwater": {
+  "sounds": [
+   "punchysounds:place_soft_1_underwater",
+   "punchysounds:place_soft_2_underwater",
+   "punchysounds:place_soft_3_underwater"
+  ]
+ },
+ "place_soft_nether": {
+  "sounds": [
+   "punchysounds:place_soft_1_nether",
+   "punchysounds:place_soft_2_nether",
+   "punchysounds:place_soft_3_nether"
+  ]
+ },
+ "place_soft_end": {
+  "sounds": [
+   "punchysounds:place_soft_1_end",
+   "punchysounds:place_soft_2_end",
+   "punchysounds:place_soft_3_end"
+  ]
+ },
+ "place_glass_default": {
+  "sounds": [
+   "punchysounds:place_glass_1_default",
+   "punchysounds:place_glass_2_default",
+   "punchysounds:place_glass_3_default"
+  ]
+ },
+ "place_glass_cave": {
+  "sounds": [
+   "punchysounds:place_glass_1_cave",
+   "punchysounds:place_glass_2_cave",
+   "punchysounds:place_glass_3_cave"
+  ]
+ },
+ "place_glass_underwater": {
+  "sounds": [
+   "punchysounds:place_glass_1_underwater",
+   "punchysounds:place_glass_2_underwater",
+   "punchysounds:place_glass_3_underwater"
+  ]
+ },
+ "place_glass_nether": {
+  "sounds": [
+   "punchysounds:place_glass_1_nether",
+   "punchysounds:place_glass_2_nether",
+   "punchysounds:place_glass_3_nether"
+  ]
+ },
+ "place_glass_end": {
+  "sounds": [
+   "punchysounds:place_glass_1_end",
+   "punchysounds:place_glass_2_end",
+   "punchysounds:place_glass_3_end"
+  ]
+ },
+ "place_metal_default": {
+  "sounds": [
+   "punchysounds:place_metal_1_default",
+   "punchysounds:place_metal_2_default",
+   "punchysounds:place_metal_3_default"
+  ]
+ },
+ "place_metal_cave": {
+  "sounds": [
+   "punchysounds:place_metal_1_cave",
+   "punchysounds:place_metal_2_cave",
+   "punchysounds:place_metal_3_cave"
+  ]
+ },
+ "place_metal_underwater": {
+  "sounds": [
+   "punchysounds:place_metal_1_underwater",
+   "punchysounds:place_metal_2_underwater",
+   "punchysounds:place_metal_3_underwater"
+  ]
+ },
+ "place_metal_nether": {
+  "sounds": [
+   "punchysounds:place_metal_1_nether",
+   "punchysounds:place_metal_2_nether",
+   "punchysounds:place_metal_3_nether"
+  ]
+ },
+ "place_metal_end": {
+  "sounds": [
+   "punchysounds:place_metal_1_end",
+   "punchysounds:place_metal_2_end",
+   "punchysounds:place_metal_3_end"
+  ]
+ }
+}
